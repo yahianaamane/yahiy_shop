@@ -1,0 +1,36 @@
+body {
+    background-color: hsl(0, 80%, 43%);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(0, 0, 255);
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+#L1, #L2 {
+    background-color: #e6ffff;
+    font-style: italic;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+img:hover {
+    width: 155px;
+    height: 155px;
+}
+
+form {
+    padding: 20px;
+}

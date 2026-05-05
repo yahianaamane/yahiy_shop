@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Product</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js"></script>
+</head>
+<body>
+    <form action="commande.php" method="POST" onsubmit="return Validation_order()">
+        <table>
+            <tr>
+<td rowspan="6">
+<img src="image1.jpg.jpg" width="300" height="300">
+</td>
+</tr>
+            <tr><td>Color:</td><td><input type="radio" name="color" value="Red"> Red <input type="radio" name="color" value="Blue"> Blue</td></tr>
+            <tr><td>Quantity:</td><td><select id="quantity"><option value="1">1</option><option value="2">2</option></select></td></tr>
+            <tr><td colspan="2"><input type="submit" value="Order Now"></td></tr>
+        </table>
+    </form>
+</body>
+</html>

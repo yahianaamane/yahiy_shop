@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js"></script>
+</head>
+<body>
+
+    <h1>Create an Account</h1>
+    <form action="inscription.php" method="POST" onsubmit="return Validation_infos()">
+        <table border="1">
+         
+            <tr><td>First Name:</td><td><input type="text" id="firstname" name="firstname"></td></tr>
+            <tr><td>Last Name:</td><td><input type="text" id="lastname" name="lastname"></td></tr>
+            <tr><td>Age:</td><td><input type="number" id="age" name="age"></td></tr>
+            
+            <tr>
+                <td>Wilaya:</td>
+                <td>
+                    <select id="wilaya" name="wilaya">
+                        <option value="Algiers">Algiers</option>
+                        <option value="Oran">Oran</option>
+                        <option value="Setif">Setif</option>
+                        <option value="BBA">BBA</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr><td>Phone:</td><td><input type="text" id="phone" name="phone"></td></tr>
+            <tr><td>Email:</td><td><input type="email" id="email" name="email"></td></tr>
+            <tr><td>Address:</td><td><input type="text" id="address" name="address"></td></tr>
+            <tr><td>Password:</td><td><input type="password" id="password" name="password"></td></tr>
+            <tr><td>Confirm:</td><td><input type="password" id="confirm" name="confirm"></td></tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td><input type="reset" value="Cancel"></td>
+                <td><input type="submit" value="Register"></td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
